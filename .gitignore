@@ -1,0 +1,12 @@
+# model weights and data (not stored in this repository)
+*.pt
+*.pth
+*.onnx
+*.ckpt
+data/
+images/
+*.zip
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

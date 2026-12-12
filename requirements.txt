@@ -1,0 +1,15 @@
+# Tested on Kaggle (Python 3.10/3.11, NVIDIA T4 GPU)
+torch>=2.0
+torchvision>=0.15
+timm>=0.9
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+Pillow
+ImageHash
+tqdm
+onnx
+onnxruntime
+onnxscript
